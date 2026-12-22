@@ -1,5 +1,7 @@
 # Neurapedia
 
+[Open a sample volume](#quick-start) · [Follow the pipeline](#what-the-pipeline-does) · [Review privacy safeguards](#privacy-and-safety)
+
 Neurapedia is a local, research-only neuroimaging inspection toolkit. It accepts small NumPy volumes in the core installation and provides optional NIfTI/DICOM adapters for real imaging files.
 
 It is not a diagnostic system and does not provide treatment recommendations. Every experimental observation requires qualified human review.
