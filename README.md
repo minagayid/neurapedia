@@ -6,6 +6,18 @@ Neurapedia is a local, research-only neuroimaging inspection toolkit. It accepts
 
 It is not a diagnostic system and does not provide treatment recommendations. Every experimental observation requires qualified human review.
 
+## Inspect a volume without uploading a scan
+
+```mermaid
+flowchart LR
+    A["Synthetic volume"] --> B["Local analysis"] --> C["HTML report"]
+    B --> D["JSON sidecar"]
+    style A fill:#16324f,stroke:#16324f,color:#fff
+    style C fill:#d1fae5,stroke:#0f766e,color:#134e4a
+```
+
+Start with the 48 × 48 × 24 demo below. Open `neurapedia-report.html` in your browser and compare its reported dimensions with the JSON file beside it. No patient data is needed.
+
 ## Quick start
 
 Requirements: 64-bit CPython 3.10–3.12 and NumPy. The core workflow runs locally without a server, database, cloud account, or model download.
