@@ -6,6 +6,10 @@ Neurapedia is a local, research-only neuroimaging inspection toolkit. It accepts
 
 It is not a diagnostic system and does not provide treatment recommendations. Every experimental observation requires qualified human review.
 
+![Neurapedia synthetic MRI report with dimensions, region legend and observations for review](docs/previews/overview.jpg)
+
+*Generated locally with the 48 × 48 × 24 synthetic demo. The observations are examples for human review.*
+
 ## Inspect a volume without uploading a scan
 
 ```mermaid
